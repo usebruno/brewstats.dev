@@ -1,5 +1,5 @@
 {
-  "nextId": 10719,
+  "nextId": 10741,
   "apps": {
     "a2ps": "0",
     "a52dec": "1",
@@ -10719,6 +10719,28 @@
     "upmd": "29db",
     "uutils-grep": "29dc",
     "uutils-sed": "29dd",
-    "ziggy": "29de"
+    "ziggy": "29de",
+    "ade": "29df",
+    "apicula": "29e0",
+    "arkscript": "29e1",
+    "camilladsp": "29e2",
+    "claude-carbon": "29e3",
+    "clice": "29e4",
+    "decapod": "29e5",
+    "kapitsa": "29e6",
+    "lightpanda": "29e7",
+    "llama-swap": "29e8",
+    "mapcache": "29e9",
+    "methyldackel": "29ea",
+    "nogon": "29eb",
+    "postgresql@19": "29ec",
+    "reviewdog": "29ed",
+    "revo": "29ee",
+    "sdkman-cli": "29ef",
+    "ssh-tpm-agent": "29f0",
+    "step-kms-plugin": "29f1",
+    "ulmblas": "29f2",
+    "vespin": "29f3",
+    "xnec2c": "29f4"
   }
 }
