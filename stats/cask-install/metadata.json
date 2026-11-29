@@ -1,5 +1,5 @@
 {
-  "nextId": 9194,
+  "nextId": 9211,
   "apps": {
     "3316": "1df0",
     "7777": "0",
@@ -9194,6 +9194,23 @@
     "tab-finder": "23e6",
     "upload-remote": "23e7",
     "weftcut": "23e8",
-    "zephium": "23e9"
+    "zephium": "23e9",
+    "anomaly-spaceman": "23ea",
+    "bloopemail": "23eb",
+    "chapar": "23ec",
+    "crushpaper": "23ed",
+    "dimble": "23ee",
+    "focus-video": "23ef",
+    "insta360-wave-controller": "23f0",
+    "ladybird": "23f1",
+    "layout-department": "23f2",
+    "microsoft-copilot": "23f3",
+    "paradev": "23f4",
+    "passenger-ide": "23f5",
+    "sevoflurane": "23f6",
+    "smartgit@preview": "23f7",
+    "stablebar": "23f8",
+    "tactile": "23f9",
+    "velaterm": "23fa"
   }
 }

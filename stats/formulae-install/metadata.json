@@ -1,5 +1,5 @@
 {
-  "nextId": 10741,
+  "nextId": 10770,
   "apps": {
     "a2ps": "0",
     "a52dec": "1",
@@ -10741,6 +10741,35 @@
     "step-kms-plugin": "29f1",
     "ulmblas": "29f2",
     "vespin": "29f3",
-    "xnec2c": "29f4"
+    "xnec2c": "29f4",
+    "acryl": "29f5",
+    "agent-deck": "29f6",
+    "agrum": "29f7",
+    "alloydb-auth-proxy": "29f8",
+    "bentopdf": "29f9",
+    "chrome-devtools-cli": "29fa",
+    "clariti-openssl": "29fb",
+    "dezoomify": "29fc",
+    "dezoomify-cli": "29fd",
+    "gemini-api-cli": "29fe",
+    "google-colab-cli": "29ff",
+    "gtk4-layer-shell": "2a00",
+    "ikea-availability-checker": "2a01",
+    "jotter": "2a02",
+    "ku": "2a03",
+    "kwnt": "2a04",
+    "lan-orangutan": "2a05",
+    "lektra": "2a06",
+    "libmixmod": "2a07",
+    "libxml++@2": "2a08",
+    "linux-headers@4.19": "2a09",
+    "macpow": "2a0a",
+    "nextpnr-himbaechel": "2a0b",
+    "oscar64": "2a0c",
+    "planoai": "2a0d",
+    "semaphore": "2a0e",
+    "trimmomatic": "2a0f",
+    "trinity": "2a10",
+    "verdict": "2a11"
   }
 }
