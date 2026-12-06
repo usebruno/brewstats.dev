@@ -1,5 +1,5 @@
 {
-  "nextId": 10770,
+  "nextId": 10795,
   "apps": {
     "a2ps": "0",
     "a52dec": "1",
@@ -10770,6 +10770,31 @@
     "semaphore": "2a0e",
     "trimmomatic": "2a0f",
     "trinity": "2a10",
-    "verdict": "2a11"
+    "verdict": "2a11",
+    "acme-lsp": "2a12",
+    "arti": "2a13",
+    "frr": "2a14",
+    "ghostty-shaders": "2a15",
+    "kafkactl-gcp-plugin": "2a16",
+    "kanzo": "2a17",
+    "kuna": "2a18",
+    "levelrail": "2a19",
+    "libcangjie": "2a1a",
+    "maas": "2a1b",
+    "maas-cli": "2a1c",
+    "maas-client": "2a1d",
+    "nano-syntax-highlighting": "2a1e",
+    "openjdk-test": "2a1f",
+    "plumesign": "2a20",
+    "pydantic-ai-pax": "2a21",
+    "remmina": "2a22",
+    "roc": "2a23",
+    "routekit": "2a24",
+    "rtrlib": "2a25",
+    "rustfs-cli": "2a26",
+    "serde-generate": "2a27",
+    "taut": "2a28",
+    "vestige": "2a29",
+    "wasi-sdk": "2a2a"
   }
 }
