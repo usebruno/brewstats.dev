@@ -1,5 +1,5 @@
 {
-  "nextId": 10825,
+  "nextId": 10847,
   "apps": {
     "a2ps": "0",
     "a52dec": "1",
@@ -10825,6 +10825,28 @@
     "trip": "2a45",
     "weavon": "2a46",
     "xplanet2": "2a47",
-    "zensical": "2a48"
+    "zensical": "2a48",
+    "ast-bro": "2a49",
+    "atc": "2a4a",
+    "bwa-mem3": "2a4b",
+    "cgreen": "2a4c",
+    "cve-lite-cli": "2a4d",
+    "f5c": "2a4e",
+    "go@1.27": "2a4f",
+    "josh": "2a50",
+    "magnitude": "2a51",
+    "materialcraft-cli": "2a52",
+    "opustags": "2a53",
+    "pmacct": "2a54",
+    "pynitrokey": "2a55",
+    "pyperf": "2a56",
+    "python-sbom": "2a57",
+    "runyte": "2a58",
+    "seven-kingdoms-ambition": "2a59",
+    "stax": "2a5a",
+    "terrahour": "2a5b",
+    "texturecraft-cli": "2a5c",
+    "virt-viewer": "2a5d",
+    "zshireki": "2a5e"
   }
 }
