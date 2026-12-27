@@ -1,5 +1,5 @@
 {
-  "nextId": 10847,
+  "nextId": 10875,
   "apps": {
     "a2ps": "0",
     "a52dec": "1",
@@ -10847,6 +10847,34 @@
     "terrahour": "2a5b",
     "texturecraft-cli": "2a5c",
     "virt-viewer": "2a5d",
-    "zshireki": "2a5e"
+    "zshireki": "2a5e",
+    "anicraft-cli": "2a5f",
+    "bottle_ball": "2a60",
+    "carp": "2a61",
+    "comdb2": "2a62",
+    "craft-anything-cli": "2a63",
+    "darkline-cli": "2a64",
+    "defines_ball": "2a65",
+    "dep_child": "2a66",
+    "dep_parent": "2a67",
+    "envdump": "2a68",
+    "fud-ai": "2a69",
+    "libgit2@1.9": "2a6a",
+    "localtest": "2a6b",
+    "opcua-commander": "2a6c",
+    "powerpc-elf-binutils": "2a6d",
+    "powerpc-elf-gcc": "2a6e",
+    "probe_ball": "2a6f",
+    "rvwr": "2a70",
+    "seerr": "2a71",
+    "sourceball": "2a72",
+    "sparc-elf-binutils": "2a73",
+    "sparc-elf-gcc": "2a74",
+    "sparc64-elf-binutils": "2a75",
+    "sparc64-elf-gcc": "2a76",
+    "svt-av2": "2a77",
+    "textql": "2a78",
+    "tokedex": "2a79",
+    "up_ball": "2a7a"
   }
 }
